@@ -1,5 +1,6 @@
 ### Authentication API
 #### Owerview
+Endpoints for providing and refreshing native Bearer Token of predefined admin users.
 | METHOD | NAME | ENDPOINT | SECURED |
 | ------ |:-    |:-        | :-----: |
 | POST   | Authenticate            |`/auth`                                                                    | - |
@@ -9,6 +10,7 @@
 
 ### Participant API
 #### Owerview
+Endpoints for managing players and teams in system. Player contain detailed information about single participant, and team is a unique combination of two players.
 | METHOD | NAME | ENDPOINT | SECURED |
 | ------ |:-    |:-        | :-----: |
 | GET    | Player                  |`/participants/players/{playerId}`                                         | - |
@@ -23,6 +25,7 @@
 
 ### Tournament API
 #### Owerview
+Endpoints for managing tournaments and its contests in system. Tournament contain detailed information about the event with linked contests items generated for each enrolled participant. Contest contains information about participants and score.
 | METHOD | NAME | ENDPOINT | SECURED |
 | ------ |:-    |:-        | :-----: |
 | GET    | Tournament              |`/tournaments/{tournamentId}`                                              | - |
