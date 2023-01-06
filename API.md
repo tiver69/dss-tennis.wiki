@@ -1,13 +1,14 @@
-### APIs
-#### Authentication API
-
+### Authentication API
+#### Owerview
 | METHOD | NAME | ENDPOINT | SECURED |
 | ------ |:-    |:-        | :-----: |
 | POST   | Authenticate            |`/auth`                                                                    | - |
 | POST   | Refresh Token           |`/auth/refresh`                                                            | + |
 
-#### Participant API
+***
 
+### Participant API
+#### Owerview
 | METHOD | NAME | ENDPOINT | SECURED |
 | ------ |:-    |:-        | :-----: |
 | GET    | Player                  |`/participants/players/{playerId}`                                         | - |
@@ -18,8 +19,10 @@
 | POST   | Team                    |`/participants/teams`                                                      | + |
 | GET    | Teams                   |`/participants/teams?page=5&pageSize=10`                                   | - |
 
-#### Tournament API
+***
 
+### Tournament API
+#### Owerview
 | METHOD | NAME | ENDPOINT | SECURED |
 | ------ |:-    |:-        | :-----: |
 | GET    | Tournament              |`/tournaments/{tournamentId}`                                              | - |
@@ -34,6 +37,8 @@
 | PATCH  | Contest Score           |`/tournaments/{tournamentId}/contest/{contestId}/score`                    | + |
 | PATCH  | Contest Tech Defeat     |`/tournaments/{{tournamentId}}/contest/{{contestId}}/techDefeat`           | + |
 
+***
+
 ### Warnings
 * ###### `TEAM_NOT_FOUND`
 * ###### `PLAYER_NOT_FOUND`
@@ -42,6 +47,8 @@
 * ###### `PAGE_OUT_OF_LOWER_RANGE`
 * ###### `PAGE_OUT_OF_UPPER_RANGE`
 * ###### `PAGE_SIZE_OUT_OF_RANGE`
+
+***
 
 ### Errors
 * ###### `TOURNAMENT_NAME_EMPTY`
