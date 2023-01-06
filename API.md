@@ -1,9 +1,9 @@
 ### APIs
-| **Information type** | **Description** |
- — — | — -
-| info one | this is the first part of the description element of the table |
-| info two | this is the second part of the description element of the table |
-| info three | this is the third part of the description element of the table |
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
 
 ### Warnings
 * ###### `TEAM_NOT_FOUND`
