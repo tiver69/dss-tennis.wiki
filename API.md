@@ -1,9 +1,19 @@
 ### APIs
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| METHOD       | NAME            | ENDPOINT      | SECURED  |
+| ------------ |:--------------- |:------------- | :----:   |
+|     POST     |  Authenticate   |`/auth`                                   |    -     |
+|     POST     |  Refresh Token  |`/auth/refresh`                           |    +     |
+|     GET      |  Player         |`/participants/players/{{playerId}}`      |    -     |
+|     POST     |  Player         |`/participants/players`                   |    +     |
+|     PATCH    |  Player         |`/participants/players/{{playerId}}`      |    +     |
+|     GET      |  Players        |`/participants/players?page=5&pageSize=10`|    -     |
+|     GET      |  Team           |`/participants/teams/{{teamId}}`          |    -     |
+|     POST     |  Team           |`/participants/teams`                     |    +     |
+|     GET      |  Teams          |`/participants/teams?page=5&pageSize=10`  |    -     |
+|     GET      |  Tournament     |`/tournaments/{{tournamentId}}`           |    -     |
+|     POST     |  Tournament     |`/tournaments`                            |    +     |
+|     PATCH    |  Tournament     |`/tournaments/{{tournamentId}}`           |    +     |
+|     GET      |  Tournaments    |`/tournaments?page=5&pageSize=10`         |    -     |
 
 ### Warnings
 * ###### `TEAM_NOT_FOUND`
