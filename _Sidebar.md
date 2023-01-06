@@ -1,0 +1,1 @@
+![](https://dss-tennis.com.ua/wp-content/uploads/2016/08/logodss1-300x214.jpg)
