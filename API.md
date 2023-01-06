@@ -1,8 +1,15 @@
 ### APIs
+#### Authentication API
+
 | METHOD | NAME | ENDPOINT | SECURED |
 | ------ |:-    |:-        | :-----: |
 | POST   | Authenticate            |`/auth`                                                                    | - |
 | POST   | Refresh Token           |`/auth/refresh`                                                            | + |
+
+#### Participant API
+
+| METHOD | NAME | ENDPOINT | SECURED |
+| ------ |:-    |:-        | :-----: |
 | GET    | Player                  |`/participants/players/{playerId}`                                         | - |
 | POST   | Player                  |`/participants/players`                                                    | + |
 | PATCH  | Player                  |`/participants/players/{playerId}`                                         | + |
@@ -10,6 +17,11 @@
 | GET    | Team                    |`/participants/teams/{teamId}`                                             | - |
 | POST   | Team                    |`/participants/teams`                                                      | + |
 | GET    | Teams                   |`/participants/teams?page=5&pageSize=10`                                   | - |
+
+#### Tournament API
+
+| METHOD | NAME | ENDPOINT | SECURED |
+| ------ |:-    |:-        | :-----: |
 | GET    | Tournament              |`/tournaments/{tournamentId}`                                              | - |
 | POST   | Tournament              |`/tournaments`                                                             | + |
 | PATCH  | Tournament              |`/tournaments/{tournamentId}`                                              | + |
