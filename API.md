@@ -1,19 +1,26 @@
 ### APIs
-| METHOD       | NAME            | ENDPOINT      | SECURED  |
-| ------------ |:--------------- |:------------- | :----:   |
-|     POST     |  Authenticate   |`/auth`                                   |    -     |
-|     POST     |  Refresh Token  |`/auth/refresh`                           |    +     |
-|     GET      |  Player         |`/participants/players/{{playerId}}`      |    -     |
-|     POST     |  Player         |`/participants/players`                   |    +     |
-|     PATCH    |  Player         |`/participants/players/{{playerId}}`      |    +     |
-|     GET      |  Players        |`/participants/players?page=5&pageSize=10`|    -     |
-|     GET      |  Team           |`/participants/teams/{{teamId}}`          |    -     |
-|     POST     |  Team           |`/participants/teams`                     |    +     |
-|     GET      |  Teams          |`/participants/teams?page=5&pageSize=10`  |    -     |
-|     GET      |  Tournament     |`/tournaments/{{tournamentId}}`           |    -     |
-|     POST     |  Tournament     |`/tournaments`                            |    +     |
-|     PATCH    |  Tournament     |`/tournaments/{{tournamentId}}`           |    +     |
-|     GET      |  Tournaments    |`/tournaments?page=5&pageSize=10`         |    -     |
+| METHOD | NAME | ENDPOINT | SECURED |
+| ------ |:-    |:-        | :-----: |
+| POST   | Authenticate            |`/auth`                                                                    | - |
+| POST   | Refresh Token           |`/auth/refresh`                                                            | + |
+| GET    | Player                  |`/participants/players/{playerId}`                                         | - |
+| POST   | Player                  |`/participants/players`                                                    | + |
+| PATCH  | Player                  |`/participants/players/{playerId}`                                         | + |
+| GET    | Players                 |`/participants/players?page=5&pageSize=10`                                 | - |
+| GET    | Team                    |`/participants/teams/{teamId}`                                             | - |
+| POST   | Team                    |`/participants/teams`                                                      | + |
+| GET    | Teams                   |`/participants/teams?page=5&pageSize=10`                                   | - |
+| GET    | Tournament              |`/tournaments/{tournamentId}`                                              | - |
+| POST   | Tournament              |`/tournaments`                                                             | + |
+| PATCH  | Tournament              |`/tournaments/{tournamentId}`                                              | + |
+| DELETE | Tournament              |`/tournaments/{tournamentId}`                                              | + |
+| GET    | Tournaments             |`/tournaments?page=5&pageSize=10`                                          | - |
+| POST   | Tournament Participants |`/tournaments/{tournamentId}/participants`                                 | + |
+| DELETE | Tournament Participants |`/tournaments/{tournamentId}/participants/{participantId}?techDefeat=false`| + |
+| GET    | Contest                 |`/tournaments/{{tournamentId}}/contest/{{contestId}}`                      | - |
+| POST   | Contest Score           |`/tournaments/{tournamentId}/contest/{contestId}/score`                    | + |
+| PATCH  | Contest Score           |`/tournaments/{tournamentId}/contest/{contestId}/score`                    | + |
+| PATCH  | Contest Tech Defeat     |`/tournaments/{{tournamentId}}/contest/{{contestId}}/techDefeat`           | + |
 
 ### Warnings
 * ###### `TEAM_NOT_FOUND`
